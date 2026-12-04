@@ -1,14 +1,121 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="100%" role="img" aria-labelledby="title desc">
-  <title id="title">Sai Kiran's tech stack</title><desc id="desc">Neon-themed cards for HTML5, CSS3, JavaScript, Git, and GitHub.</desc>
-  <defs><radialGradient id="g1" cx=".85" cy=".4" r=".6"><stop offset="0" stop-color="#22d3ee" stop-opacity=".25"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient><radialGradient id="g2" cx=".1" cy=".9" r=".6"><stop offset="0" stop-color="#e879f9" stop-opacity=".18"/><stop offset="1" stop-color="#e879f9" stop-opacity="0"/></radialGradient><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity=".02"/></linearGradient></defs>
-  <rect width="1200" height="400" fill="#04070d"/><rect width="1200" height="400" fill="url(#g1)"/><rect width="1200" height="400" fill="url(#g2)"/>
-  <g stroke="#22d3ee" stroke-opacity=".14"><path d="M600 240L0 400M600 240L300 400M600 240L600 400M600 240L900 400M600 240L1200 400M0 330H1200M0 365H1200M0 400H1200"/></g>
-  <text x="600" y="66" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="800" fill="#a5f3fc">TECH STACK</text>
-  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
-    <g><rect x="50" y="130" width="200" height="150" rx="16" fill="#2a160d" fill-opacity=".8" stroke="#fb923c" stroke-width="2"/><rect x="50" y="130" width="200" height="150" rx="16" fill="url(#gl)"/><text x="150" y="195" font-size="27" font-weight="800" fill="#fff">HTML5</text><text x="150" y="232" font-size="15" fill="#fdba74">Structure</text></g>
-    <g><rect x="280" y="130" width="200" height="150" rx="16" fill="#0d1d30" fill-opacity=".8" stroke="#38bdf8" stroke-width="2"/><rect x="280" y="130" width="200" height="150" rx="16" fill="url(#gl)"/><text x="380" y="195" font-size="27" font-weight="800" fill="#fff">CSS3</text><text x="380" y="232" font-size="15" fill="#bae6fd">Styling</text></g>
-    <g><rect x="510" y="130" width="200" height="150" rx="16" fill="#2a250b" fill-opacity=".8" stroke="#facc15" stroke-width="2"/><rect x="510" y="130" width="200" height="150" rx="16" fill="url(#gl)"/><text x="610" y="195" font-size="24" font-weight="800" fill="#fff">JavaScript</text><text x="610" y="232" font-size="15" fill="#fef08a">Interactivity</text></g>
-    <g><rect x="740" y="130" width="200" height="150" rx="16" fill="#2a160d" fill-opacity=".8" stroke="#fb7185" stroke-width="2"/><rect x="740" y="130" width="200" height="150" rx="16" fill="url(#gl)"/><text x="840" y="195" font-size="27" font-weight="800" fill="#fff">Git</text><text x="840" y="232" font-size="15" fill="#fecdd3">Version control</text></g>
-    <g><rect x="970" y="130" width="200" height="150" rx="16" fill="#171923" fill-opacity=".8" stroke="#c4b5fd" stroke-width="2"/><rect x="970" y="130" width="200" height="150" rx="16" fill="url(#gl)"/><text x="1070" y="195" font-size="24" font-weight="800" fill="#fff">GitHub</text><text x="1070" y="232" font-size="15" fill="#ddd6fe">Collaboration</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="title desc">
+  <title id="title">Sai Kiran's tech stack</title>
+  <desc id="desc">A neon cyberpunk grid displaying languages, frameworks, styling, real-time tools, backend tools, and testing tools.</desc>
+  <defs>
+    <radialGradient id="cyanGlow" cx="82%" cy="30%" r="62%"><stop offset="0" stop-color="#22d3ee" stop-opacity=".24"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pinkGlow" cx="10%" cy="92%" r="65%"><stop offset="0" stop-color="#ec4899" stop-opacity=".20"/><stop offset="1" stop-color="#ec4899" stop-opacity="0"/></radialGradient>
+    <linearGradient id="cardGlass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity=".025"/></linearGradient>
+    <filter id="titleGlow" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="#050713"/>
+  <rect width="1200" height="675" fill="url(#cyanGlow)"/>
+  <rect width="1200" height="675" fill="url(#pinkGlow)"/>
+
+  <g stroke="#3fbdf1" stroke-opacity=".14" stroke-width="1">
+    <path d="M600 285L0 675M600 285L240 675M600 285L600 675M600 285L960 675M600 285L1200 675"/>
+    <path d="M0 505H1200M0 548H1200M0 605H1200M0 675H1200"/>
+  </g>
+
+  <text x="600" y="82" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="44" font-weight="900" fill="#f8fafc" filter="url(#titleGlow)">TECH STACK</text>
+
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <!-- Languages -->
+    <g>
+      <rect x="82" y="115" width="305" height="215" rx="18" fill="#09172a" fill-opacity=".82" stroke="#38bdf8" stroke-width="3"/>
+      <rect x="82" y="115" width="305" height="215" rx="18" fill="url(#cardGlass)"/>
+      <text x="108" y="154" font-size="20" font-weight="900" fill="#7dd3fc" letter-spacing="1.8">LANGUAGES</text>
+      <g fill="#091827" stroke="#38bdf8" stroke-width="1.4">
+        <rect x="108" y="178" width="142" height="34" rx="17"/><rect x="258" y="178" width="100" height="34" rx="17"/>
+        <rect x="108" y="220" width="92" height="34" rx="17"/><rect x="208" y="220" width="70" height="34" rx="17"/>
+      </g>
+      <g fill="#dbeafe" font-family="Consolas,monospace" font-size="14" font-weight="700">
+        <text x="128" y="200">TypeScript</text><text x="268" y="200">JavaScript (ES6+)</text>
+        <text x="128" y="242">HTML5</text><text x="218" y="242">CSS3</text>
+      </g>
+    </g>
+
+    <!-- Frameworks -->
+    <g>
+      <rect x="448" y="115" width="305" height="215" rx="18" fill="#241027" fill-opacity=".82" stroke="#ec4899" stroke-width="3"/>
+      <rect x="448" y="115" width="305" height="215" rx="18" fill="url(#cardGlass)"/>
+      <text x="474" y="154" font-size="20" font-weight="900" fill="#f472b6" letter-spacing="1.8">FRAMEWORKS</text>
+      <g fill="#2a1032" stroke="#ec4899" stroke-width="1.4">
+        <rect x="474" y="178" width="112" height="34" rx="17"/><rect x="594" y="178" width="132" height="34" rx="17"/>
+      </g>
+      <g fill="#fff1f2" font-family="Consolas,monospace" font-size="14" font-weight="700">
+        <text x="491" y="200">React.js</text><text x="610" y="200">React Native (Expo)</text>
+      </g>
+    </g>
+
+    <!-- Styling -->
+    <g>
+      <rect x="814" y="115" width="305" height="215" rx="18" fill="#082832" fill-opacity=".82" stroke="#22c55e" stroke-width="3"/>
+      <rect x="814" y="115" width="305" height="215" rx="18" fill="url(#cardGlass)"/>
+      <text x="840" y="154" font-size="20" font-weight="900" fill="#86efac" letter-spacing="1.8">STYLING &amp; STATE</text>
+      <g fill="#09272d" stroke="#22c55e" stroke-width="1.4">
+        <rect x="840" y="178" width="142" height="34" rx="17"/><rect x="990" y="178" width="102" height="34" rx="17"/>
+        <rect x="840" y="220" width="142" height="34" rx="17"/><rect x="990" y="220" width="102" height="34" rx="17"/>
+        <rect x="840" y="262" width="164" height="34" rx="17"/>
+      </g>
+      <g fill="#ecfdf5" font-family="Consolas,monospace" font-size="13" font-weight="700">
+        <text x="856" y="200">Tailwind CSS</text><text x="1005" y="200">CSS Modules</text>
+        <text x="856" y="242">React Query</text><text x="1005" y="242">Context API</text>
+        <text x="856" y="284">Redux Toolkit</text>
+      </g>
+    </g>
+
+    <!-- Real-time -->
+    <g>
+      <rect x="82" y="392" width="305" height="215" rx="18" fill="#261027" fill-opacity=".82" stroke="#f43f87" stroke-width="3"/>
+      <rect x="82" y="392" width="305" height="215" rx="18" fill="url(#cardGlass)"/>
+      <text x="108" y="431" font-size="20" font-weight="900" fill="#fb7185" letter-spacing="1.8">REAL-TIME &amp; CHARTS</text>
+      <g fill="#32102b" stroke="#f472b6" stroke-width="1.4">
+        <rect x="108" y="455" width="112" height="34" rx="17"/><rect x="228" y="455" width="104" height="34" rx="17"/>
+        <rect x="108" y="497" width="150" height="34" rx="17"/><rect x="266" y="497" width="96" height="34" rx="17"/>
+        <rect x="108" y="539" width="142" height="34" rx="17"/><rect x="258" y="539" width="132" height="34" rx="17"/>
+      </g>
+      <g fill="#fff1f2" font-family="Consolas,monospace" font-size="13" font-weight="700">
+        <text x="122" y="477">WebSockets</text><text x="241" y="477">Socket.IO</text>
+        <text x="122" y="519">Live Market Streaming</text><text x="279" y="519">Recharts</text>
+        <text x="122" y="561">Apache ECharts</text><text x="271" y="561">TradingView Charts</text>
+      </g>
+    </g>
+
+    <!-- Backend -->
+    <g>
+      <rect x="448" y="392" width="305" height="215" rx="18" fill="#171d2a" fill-opacity=".82" stroke="#facc15" stroke-width="3"/>
+      <rect x="448" y="392" width="305" height="215" rx="18" fill="url(#cardGlass)"/>
+      <text x="474" y="431" font-size="20" font-weight="900" fill="#fde047" letter-spacing="1.8">BACKEND</text>
+      <g fill="#252714" stroke="#facc15" stroke-width="1.4">
+        <rect x="474" y="455" width="112" height="34" rx="17"/><rect x="594" y="455" width="130" height="34" rx="17"/>
+      </g>
+      <g fill="#fefce8" font-family="Consolas,monospace" font-size="13" font-weight="700">
+        <text x="488" y="477">Node.js</text><text x="608" y="477">Express.js</text>
+      </g>
+      <g fill="#252714" stroke="#facc15" stroke-width="1.4">
+        <rect x="474" y="497" width="130" height="34" rx="17"/><rect x="612" y="497" width="112" height="34" rx="17"/>
+      </g>
+      <g fill="#fefce8" font-family="Consolas,monospace" font-size="13" font-weight="700">
+        <text x="488" y="519">Sequelize ORM</text><text x="626" y="519">REST APIs</text>
+      </g>
+    </g>
+
+    <!-- Testing -->
+    <g>
+      <rect x="814" y="392" width="305" height="215" rx="18" fill="#09172a" fill-opacity=".82" stroke="#38bdf8" stroke-width="3"/>
+      <rect x="814" y="392" width="305" height="215" rx="18" fill="url(#cardGlass)"/>
+      <text x="840" y="431" font-size="20" font-weight="900" fill="#7dd3fc" letter-spacing="1.8">TESTING &amp; TOOLING</text>
+      <g fill="#091827" stroke="#38bdf8" stroke-width="1.4">
+        <rect x="840" y="455" width="112" height="34" rx="17"/><rect x="960" y="455" width="134" height="34" rx="17"/>
+        <rect x="840" y="497" width="132" height="34" rx="17"/><rect x="980" y="497" width="82" height="34" rx="17"/>
+        <rect x="840" y="539" width="164" height="34" rx="17"/><rect x="1012" y="539" width="86" height="34" rx="17"/>
+      </g>
+      <g fill="#dbeafe" font-family="Consolas,monospace" font-size="13" font-weight="700">
+        <text x="854" y="477">Playwright</text><text x="974" y="477">Jest</text>
+        <text x="854" y="519">React Testing Library</text><text x="994" y="519">Vite</text>
+        <text x="854" y="561">Docker (Basics)</text><text x="1026" y="561">CI/CD</text>
+      </g>
+    </g>
   </g>
 </svg>
