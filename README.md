@@ -41,17 +41,6 @@ Developer and builder focused on creating useful and engaging web applications.
 - [WebLearn Website](https://github.com/saikiran1045/weblearn-website-main) — Web learning project
 - [WebLearn](https://github.com/saikiran1045/weblearn-main) — Web learning application repository
 
-### ☕ Java & Spring Boot
-
-- [Spring Boot Kafka Demo](https://github.com/saikiran1045/springbootkafkademo) — Java project demonstrating Spring Boot and Kafka
-- [Java 8 Project](https://github.com/saikiran1045/myjava8project) — Java 8 project
-- [Spring Boot Java 8 Features 1](https://github.com/saikiran1045/springbootjava8features1) — Java 8 features with Spring Boot
-- [Spring Boot Java 8 Features](https://github.com/saikiran1045/springbootjava8features) — Java 8 feature examples using Spring Boot
-- [Spring Boot College 12](https://github.com/saikiran1045/springbootcollage12) — Spring Boot project
-- [Spring Boot College 2](https://github.com/saikiran1045/springbootcollage2) — Spring Boot project
-- [Spring Boot Mini Project 12](https://github.com/saikiran1045/springbootminiproject12) — Java Spring Boot mini project
-- [Spring Boot Mini Project 2](https://github.com/saikiran1045/springbootminiproject2) — Spring Boot mini project
-
 ## 🤝 Connect
 
 - 🐙 [GitHub](https://github.com/saikiran1045)
