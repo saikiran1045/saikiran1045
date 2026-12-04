@@ -1,73 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="title desc">
-  <title id="title">Featured projects</title>
-  <desc id="desc">Featured multi-broker trading projects NiyamCrypto and NiyamTrade.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="350" viewBox="0 0 900 350" role="img" aria-labelledby="title desc">
+  <title id="title">Featured Projects</title>
+  <desc id="desc">WebLearn Website and Rk Scalping Cloud Frontend, featured projects by Sai Kiran.</desc>
   <defs>
-    <radialGradient id="cyanGlow" cx="82%" cy="20%" r="68%"><stop offset="0" stop-color="#22d3ee" stop-opacity=".24"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
-    <radialGradient id="pinkGlow" cx="18%" cy="90%" r="58%"><stop offset="0" stop-color="#ec4899" stop-opacity=".18"/><stop offset="1" stop-color="#ec4899" stop-opacity="0"/></radialGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity=".025"/></linearGradient>
-    <filter id="titleGlow" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090b16"/>
+      <stop offset="1" stop-color="#071d26"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15232d"/>
+      <stop offset="1" stop-color="#101922"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a5f3fc"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
   </defs>
+  <rect width="900" height="350" rx="8" fill="url(#bg)"/>
+  <path d="M0 292H900M0 320H900" stroke="#16404b" stroke-width="1" opacity=".55"/>
+  <text x="450" y="48" text-anchor="middle" fill="url(#accent)" font-family="Arial,sans-serif" font-size="25" font-weight="800" letter-spacing="1">FEATURED PROJECTS</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="38" y="78" width="402" height="220" rx="18" fill="url(#card)" stroke="#22d3ee" stroke-width="2"/>
+    <circle cx="84" cy="132" r="23" fill="#123642" stroke="#22d3ee" stroke-width="1.5"/>
+    <path d="M73 132l8 8 15-17" fill="none" stroke="#a5f3fc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="122" y="127" fill="#fff" font-size="19" font-weight="700">WebLearn Website</text>
+    <text x="122" y="153" fill="#a5f3fc" font-size="12">A web learning project to explore and practice web development.</text>
+    <text x="122" y="181" fill="#67e8f9" font-size="10" letter-spacing="1">HTML  ·  CSS  ·  JAVASCRIPT</text>
+    <a href="https://github.com/saikiran1045/weblearn-website-main">
+      <rect x="122" y="220" width="126" height="34" rx="17" fill="#0e3440" stroke="#22d3ee"/>
+      <text x="185" y="242" text-anchor="middle" fill="#a5f3fc" font-size="11" font-weight="700">VIEW PROJECT ↗</text>
+    </a>
 
-  <rect width="1200" height="675" fill="#050713"/>
-  <rect width="1200" height="675" fill="url(#cyanGlow)"/>
-  <rect width="1200" height="675" fill="url(#pinkGlow)"/>
-
-  <g stroke="#3fbdf1" stroke-opacity=".13" stroke-width="1">
-    <path d="M600 310L0 675M600 310L300 675M600 310L600 675M600 310L900 675M600 310L1200 675"/>
-    <path d="M0 505H1200M0 548H1200M0 605H1200M0 675H1200"/>
+    <rect x="460" y="78" width="402" height="220" rx="18" fill="url(#card)" stroke="#22d3ee" stroke-width="2"/>
+    <circle cx="506" cy="132" r="23" fill="#123642" stroke="#22d3ee" stroke-width="1.5"/>
+    <path d="M495 132l8 8 15-17" fill="none" stroke="#a5f3fc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="544" y="127" fill="#fff" font-size="18" font-weight="700">Rk Scalping Cloud Frontend</text>
+    <text x="544" y="153" fill="#a5f3fc" font-size="12">A TypeScript-powered cloud frontend project.</text>
+    <text x="544" y="181" fill="#67e8f9" font-size="10" letter-spacing="1">TYPESCRIPT  ·  CLOUD  ·  FRONTEND</text>
+    <a href="https://github.com/saikiran1045/Rk_scalping_cloud_frontend">
+      <rect x="544" y="220" width="126" height="34" rx="17" fill="#0e3440" stroke="#22d3ee"/>
+      <text x="607" y="242" text-anchor="middle" fill="#a5f3fc" font-size="11" font-weight="700">VIEW PROJECT ↗</text>
+    </a>
   </g>
-
-  <text x="600" y="82" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="44" font-weight="900" fill="#f8fafc" filter="url(#titleGlow)">FEATURED PROJECTS</text>
-
-  <g font-family="Segoe UI,Arial,sans-serif">
-    <!-- NiyamCrypto -->
-    <g>
-      <rect x="128" y="108" width="445" height="490" rx="20" fill="#09172a" fill-opacity=".88" stroke="#38bdf8" stroke-width="3"/>
-      <rect x="128" y="108" width="445" height="490" rx="20" fill="url(#glass)"/>
-      <text x="158" y="148" font-size="18" font-weight="900" fill="#67e8f9" letter-spacing="1.7">KRAFTIT · LIVE</text>
-      <text x="158" y="198" font-size="34" font-weight="900" fill="#f8fafc">NiyamCrypto</text>
-      <text x="158" y="228" font-size="16" font-weight="700" fill="#67e8f9">Multi-Exchange Crypto Platform</text>
-      <rect x="158" y="251" width="385" height="2" fill="#38bdf8" fill-opacity=".35"/>
-
-      <text x="158" y="285" font-family="Consolas,monospace" font-size="14" font-weight="700" fill="#cbd5e1">React  ·  TypeScript  ·  WebSockets  ·  ECharts</text>
-
-      <g fill="#172033" stroke="#38bdf8" stroke-width="1" stroke-opacity=".18">
-        <rect x="158" y="318" width="385" height="52" rx="10"/><rect x="158" y="382" width="385" height="52" rx="10"/><rect x="158" y="446" width="385" height="52" rx="10"/>
-      </g>
-
-      <g fill="#e8f4ff" font-size="16" font-weight="700">
-        <text x="176" y="350">●</text><text x="198" y="350">5 exchanges in one real-time dashboard</text>
-        <text x="176" y="414">●</text><text x="198" y="414">Live Options Chain: LTP, OI, Greeks</text>
-        <text x="176" y="478">●</text><text x="198" y="478">Strategy Builder with auto execution</text>
-      </g>
-
-      <rect x="158" y="535" width="385" height="38" rx="12" fill="#061f35" stroke="#38bdf8" stroke-width="1.5"/>
-      <text x="350" y="561" text-anchor="middle" font-size="18" font-weight="900" fill="#67e8f9" letter-spacing="1.4">~40% LESS UI LAG</text>
-    </g>
-
-    <!-- NiyamTrade -->
-    <g>
-      <rect x="627" y="108" width="445" height="490" rx="20" fill="#082732" fill-opacity=".88" stroke="#22c55e" stroke-width="3"/>
-      <rect x="627" y="108" width="445" height="490" rx="20" fill="url(#glass)"/>
-      <text x="657" y="148" font-size="18" font-weight="900" fill="#86efac" letter-spacing="1.7">KRAFTIT · LIVE</text>
-      <text x="657" y="198" font-size="34" font-weight="900" fill="#f8fafc">NiyamTrade</text>
-      <text x="657" y="228" font-size="16" font-weight="700" fill="#86efac">Multi-Broker B2B Equity &amp; F&amp;O</text>
-      <rect x="657" y="251" width="385" height="2" fill="#22c55e" fill-opacity=".35"/>
-
-      <text x="657" y="285" font-family="Consolas,monospace" font-size="14" font-weight="700" fill="#cbd5e1">React  ·  TypeScript  ·  React Query  ·  Redux</text>
-
-      <g fill="#0d2a2c" stroke="#22c55e" stroke-width="1" stroke-opacity=".18">
-        <rect x="657" y="318" width="385" height="52" rx="10"/><rect x="657" y="382" width="385" height="52" rx="10"/><rect x="657" y="446" width="385" height="52" rx="10"/>
-      </g>
-
-      <g fill="#edfff4" font-size="16" font-weight="700">
-        <text x="675" y="350">●</text><text x="697" y="350">Parallel multi-leg orders: 5+ brokers</text>
-        <text x="675" y="414">●</text><text x="697" y="414">Trader-client B2B with JWT sessions</text>
-        <text x="675" y="478">●</text><text x="697" y="478">Live positions &amp; global risk controls</text>
-      </g>
-
-      <rect x="657" y="535" width="385" height="38" rx="12" fill="#082f24" stroke="#22c55e" stroke-width="1.5"/>
-      <text x="849" y="561" text-anchor="middle" font-size="18" font-weight="900" fill="#86efac" letter-spacing="1.4">5+ BROKERS · ONE STATION</text>
-    </g>
-  </g>
+  <path d="M40 330H860" stroke="#22d3ee" stroke-width="1" opacity=".32" filter="url(#glow)"/>
 </svg>

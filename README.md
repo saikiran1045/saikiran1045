@@ -23,7 +23,15 @@ Developer and builder focused on creating useful and engaging web applications.
 
 <img src="./neon-skills.svg" alt="Sai Kiran's tech stack" width="100%" />
 
-## 🚀 Projects
+## 🌟 Featured Projects
+
+<div align="center">
+
+<img src="./neon-projects.svg" alt="Featured projects: WebLearn Website and Rk Scalping Cloud Frontend" width="100%" />
+
+</div>
+
+## 🚀 More Projects
 
 ### 🌐 Frontend & Web
 
@@ -43,8 +51,6 @@ Developer and builder focused on creating useful and engaging web applications.
 - [Spring Boot College 2](https://github.com/saikiran1045/springbootcollage2) — Spring Boot project
 - [Spring Boot Mini Project 12](https://github.com/saikiran1045/springbootminiproject12) — Java Spring Boot mini project
 - [Spring Boot Mini Project 2](https://github.com/saikiran1045/springbootminiproject2) — Spring Boot mini project
-
-<img src="./neon-projects.svg" alt="Featured projects from Sai Kiran's GitHub account" width="100%" />
 
 ## 🤝 Connect
 
