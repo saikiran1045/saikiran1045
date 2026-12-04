@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![Profile Banner](https://capsule-render.vercel.app/api?type=waving&height=220&text=Sai%20Kiran&fontSize=55&fontAlignY=38&desc=Developer%20%7C%20Builder%20%7C%20Learner&descAlignY=58&color=gradient&customColorList=12)
+![Sai Kiran profile banner](./profile-banner.svg)
 
 [![GitHub followers](https://img.shields.io/github/followers/saikiran1045?style=for-the-badge&logo=github&color=blue)](https://github.com/saikiran1045)
 [![Profile views](https://komarev.com/ghpvc/?username=saikiran1045&style=for-the-badge&color=0e75b6)](https://github.com/saikiran1045)
