@@ -1,38 +1,22 @@
-# Hi there, I'm Sai Kiran 👋
-
 <div align="center">
 
-![Sai Kiran profile banner](./profile-banner.svg)
+<img src="./neon-hero.svg" alt="Sai Kiran — Developer, Builder, Learner" width="100%" />
 
 [![GitHub followers](https://img.shields.io/github/followers/saikiran1045?style=for-the-badge&logo=github&color=blue)](https://github.com/saikiran1045)
 [![Profile views](https://komarev.com/ghpvc/?username=saikiran1045&style=for-the-badge&color=0e75b6)](https://github.com/saikiran1045)
 
 </div>
 
-## 🚀 About Me
+## 👋 About Me
 
 - 💻 Passionate about building useful and engaging web experiences
 - 🌱 Continuously learning modern technologies and improving my development skills
 - 🛠️ Interested in frontend development, software projects, and open-source collaboration
 - 🤝 Open to learning, collaboration, and new opportunities
 
-## 🧰 Tech Stack
+<img src="./neon-skills.svg" alt="Tech stack: HTML5, CSS3, JavaScript, Git, and GitHub" width="100%" />
 
-<div align="center">
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
-
-## 🌟 Featured Project
-
-### [weblearn-website-main](https://github.com/saikiran1045/weblearn-website-main)
-
-A web learning project currently hosted in my GitHub repository.
+<img src="./neon-projects.svg" alt="Featured project: WebLearn Website" width="100%" />
 
 ## 📊 GitHub Stats
 
@@ -46,7 +30,7 @@ A web learning project currently hosted in my GitHub repository.
 
 ## 🤝 Connect With Me
 
-- 🐙 [GitHub](https://github.com/saikiran1045)
+🐙 [GitHub](https://github.com/saikiran1045)
 
 <div align="center">
 

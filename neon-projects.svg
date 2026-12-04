@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="100%" role="img" aria-labelledby="title desc">
+  <title id="title">Featured project</title><desc id="desc">A neon-style project card for Sai Kiran's WebLearn website.</desc>
+  <defs><radialGradient id="g1" cx=".85" cy=".4" r=".6"><stop offset="0" stop-color="#22d3ee" stop-opacity=".26"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient><radialGradient id="g2" cx=".1" cy=".9" r=".6"><stop offset="0" stop-color="#e879f9" stop-opacity=".2"/><stop offset="1" stop-color="#e879f9" stop-opacity="0"/></radialGradient><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity=".03"/></linearGradient></defs>
+  <rect width="1200" height="420" fill="#04070d"/><rect width="1200" height="420" fill="url(#g1)"/><rect width="1200" height="420" fill="url(#g2)"/>
+  <g stroke="#22d3ee" stroke-opacity=".16"><path d="M600 260L0 420M600 260L300 420M600 260L600 420M600 260L900 420M600 260L1200 420M0 340H1200M0 380H1200M0 420H1200"/></g>
+  <text x="600" y="70" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="800" fill="#a5f3fc">FEATURED PROJECT</text>
+  <rect x="150" y="120" width="900" height="210" rx="20" fill="#0b1720" fill-opacity=".85" stroke="#22d3ee" stroke-width="2.5"/><rect x="150" y="120" width="900" height="210" rx="20" fill="url(#gl)"/>
+  <circle cx="225" cy="225" r="36" fill="#22d3ee" fill-opacity=".15" stroke="#22d3ee" stroke-width="2"/><path d="M207 226l14 14 25-30" fill="none" stroke="#a5f3fc" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="290" y="205" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="800" fill="#fff">WebLearn Website</text>
+  <text x="290" y="245" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#a5f3fc">A web learning project built to explore and practice web development.</text>
+  <text x="290" y="286" font-family="Consolas,monospace" font-size="15" fill="#67e8f9">HTML · CSS · JavaScript</text>
+</svg>
