@@ -8,29 +8,43 @@
 
 ## 👋 About Me
 
-Developer and builder focused on creating useful and engaging web experiences.
+Developer and builder focused on creating useful and engaging web applications.
 
 - 🌱 Continuously learning modern technologies
-- 💻 Interested in frontend development and web projects
-- 🛠️ Practicing HTML, CSS, JavaScript, Git, and GitHub
+- 💻 Interested in frontend, backend, and full-stack development
+- 🛠️ Working with Java, Spring Boot, TypeScript, HTML, CSS, JavaScript, Git, and GitHub
 - 🤝 Open to learning, collaboration, and new opportunities
 
 ## 🧰 Skills
 
-- **Frontend:** HTML5, CSS3, JavaScript
+- **Frontend:** HTML5, CSS3, JavaScript, TypeScript
+- **Backend:** Java, Spring Boot, Kafka
 - **Tools:** Git, GitHub
 
 <img src="./neon-skills.svg" alt="Sai Kiran's tech stack" width="100%" />
 
 ## 🚀 Projects
 
-### [WebLearn Website](https://github.com/saikiran1045/weblearn-website-main)
+### 🌐 Frontend & Web
 
-A web learning project created to explore and practice frontend development.
+- [Rk Scalping Web](https://github.com/saikiran1045/Rk_scalping_web) — HTML-based web project
+- [Rk Scalping Cloud Frontend](https://github.com/saikiran1045/Rk_scalping_cloud_frontend) — TypeScript cloud frontend project
+- [Nova8Labs](https://github.com/saikiran1045/Nova8Labs-main) — TypeScript application project
+- [WebLearn Website](https://github.com/saikiran1045/weblearn-website-main) — Web learning project
+- [WebLearn](https://github.com/saikiran1045/weblearn-main) — Web learning application repository
 
-**Built with:** HTML · CSS · JavaScript
+### ☕ Java & Spring Boot
 
-<img src="./neon-projects.svg" alt="Featured project: WebLearn Website" width="100%" />
+- [Spring Boot Kafka Demo](https://github.com/saikiran1045/springbootkafkademo) — Java project demonstrating Spring Boot and Kafka
+- [Java 8 Project](https://github.com/saikiran1045/myjava8project) — Java 8 project
+- [Spring Boot Java 8 Features 1](https://github.com/saikiran1045/springbootjava8features1) — Java 8 features with Spring Boot
+- [Spring Boot Java 8 Features](https://github.com/saikiran1045/springbootjava8features) — Java 8 feature examples using Spring Boot
+- [Spring Boot College 12](https://github.com/saikiran1045/springbootcollage12) — Spring Boot project
+- [Spring Boot College 2](https://github.com/saikiran1045/springbootcollage2) — Spring Boot project
+- [Spring Boot Mini Project 12](https://github.com/saikiran1045/springbootminiproject12) — Java Spring Boot mini project
+- [Spring Boot Mini Project 2](https://github.com/saikiran1045/springbootminiproject2) — Spring Boot mini project
+
+<img src="./neon-projects.svg" alt="Featured projects from Sai Kiran's GitHub account" width="100%" />
 
 ## 🤝 Connect
 
